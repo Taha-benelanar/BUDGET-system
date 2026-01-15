@@ -1,0 +1,160 @@
+.summary-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: var(--spacing-lg);
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    animation: fadeInRight 0.5s ease-out backwards;
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.row-label {
+    font-weight: 500;
+    color: #475569;
+}
+
+.row-values {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.row-amount {
+    font-weight: 700;
+    color: #1a202c;
+    font-family: var(--font-display);
+}
+
+.row-percent {
+    font-size: 0.875rem;
+    color: #94a3b8;
+    min-width: 50px;
+    text-align: right;
+}
+
+.summary-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.1), transparent);
+    margin: var(--spacing-md) 0;
+}
+
+.total-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 800;
+    font-size: 1.125rem;
+    color: #1a202c;
+}
+
+.total-amount {
+    font-family: var(--font-display);
+}
+
+/* Remaining Box */
+.remaining-box {
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all var(--transition-base);
+}
+
+.remaining-label {
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+.remaining-value {
+    font-size: 1.5rem;
+    font-weight: 800;
+    font-family: var(--font-display);
+}
+
+/* Health Badge */
+.health-badge {
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.875rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    animation: pulse 2s infinite;
+}
+
+/* Health Colors */
+.health-excellent {
+    background: rgba(16, 185, 129, 0.1);
+    color: #059669;
+}
+
+.health-good {
+    background: rgba(59, 130, 246, 0.1);
+    color: #2563eb;
+}
+
+.health-warning {
+    background: rgba(245, 158, 11, 0.1);
+    color: #d97706;
+}
+
+.health-danger {
+    background: rgba(239, 68, 68, 0.1);
+    color: #dc2626;
+}
+
+/* Status Icons */
+.badge-icon {
+    font-size: 1.25rem;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.02);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 480px) {
+    .remaining-box {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+}

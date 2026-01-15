@@ -1,0 +1,245 @@
+# ========================================
+# GITIGNORE - Budget Manager Application
+# ========================================
+# Ne committez pas les fichiers sensibles!
+# ========================================
+
+# ========================================
+# SECRETS ET CONFIGURATION
+# ========================================
+.env
+.env.*
+!.env.example
+*.env
+*.env.local
+*.env.production
+
+# Mots de passe et configurations MySQL
+mysql_credentials.txt
+database_password.txt
+
+# ========================================
+# BASE DE DONNÉES
+# ========================================
+# Fichier SQLite (si vous l'utilisez encore)
+*.sqlite3
+*.db
+db.sqlite3
+
+# Sauvegardes MySQL
+backup_*.sql
+*.backup
+dumps/
+backups/
+
+# ========================================
+# PYTHON / DJANGO
+# ========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnement virtuel
+venv/
+env/
+ENV/
+.venv/
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3-journal
+
+# Migration files (optionnel, dépend de votre workflow)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# Django static files
+/static/
+staticfiles/
+media/
+
+# Fichiers de session
+*.session
+
+# ========================================
+# FRONTEND / REACT / VITE
+# ========================================
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.cover
+.nyc_output
+
+# Production builds
+/build
+/dist
+*.local
+
+# Vite
+.vite/
+vite.config.js.timestamp-*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ========================================
+# IDE / ÉDITEURS
+# ========================================
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ========================================
+# SYSTÈME D'EXPLOITATION
+# ========================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+.fuse_hidden*
+
+# ========================================
+# FICHIERS TEMPORAIRES
+# ========================================
+*.tmp
+*.temp
+*.bak
+*.cache
+*.pid
+*.seed
+*.pid.lock
+
+# ========================================
+# DONNÉES DE TEST
+# ========================================
+# Fichiers de test et données sensibles
+test_data/
+sample_data.json
+*.test.js.snap
+
+# ========================================
+# CERTIFICATS ET CLÉS
+# ========================================
+*.pem
+*.key
+*.cert
+*.crt
+ssl/
+certs/
+
+# ========================================
+# BUILD / COMPILATION
+# ========================================
+*.o
+*.so
+*.exe
+*.dll
+*.dylib
+
+# ========================================
+# AUTRES
+# ========================================
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Rope
+.ropeproject
+
+# mkdocs
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# ========================================
+# FICHIERS PROJET SPÉCIFIQUES
+# ========================================
+# Logs du serveur
+server.log
+*.log
+
+# Fichiers de vérification
+check_output.txt
+test.txt
+
+# Fichiers de développement locaux
+local_config.py
+dev_settings.py
+
+# Notes personnelles
+NOTES.md
+TODO.md
+.todo
+
+# ========================================
+# FIN DU GITIGNORE
+# ========================================

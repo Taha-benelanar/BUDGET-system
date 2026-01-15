@@ -1,0 +1,207 @@
+.budget-form-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-lg);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+}
+
+.section-header h2 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a202c;
+}
+
+.icon-wrapper {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    background: var(--primary-gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    box-shadow: var(--shadow-glow);
+}
+
+/* Salary Section */
+.salary-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.salary-input {
+    font-size: 1.25rem !important;
+    font-weight: 600;
+    text-align: center;
+    border: 2px solid rgba(102, 126, 234, 0.1);
+    background: rgba(102, 126, 234, 0.05) !important;
+}
+
+.salary-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: var(--spacing-md);
+    background: rgba(16, 185, 129, 0.1);
+    border-radius: var(--radius-lg);
+    color: var(--success);
+}
+
+.salary-display .currency {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.salary-display .amount {
+    font-size: 2.5rem;
+    font-weight: 800;
+    font-family: var(--font-display);
+}
+
+/* Expenses List */
+.expenses-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.expense-item {
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+    transition: all var(--transition-base);
+    animation: slideLeft 0.5s ease-out backwards;
+}
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.expense-item:hover {
+    transform: scale(1.02);
+    border-color: var(--primary);
+    box-shadow: var(--shadow-md);
+}
+
+.expense-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.expense-icon {
+    font-size: 1.5rem;
+    min-width: 40px;
+}
+
+.expense-name-input {
+    font-weight: 600 !important;
+    border: none !important;
+    background: transparent !important;
+    padding-left: 0 !important;
+    color: #1a202c !important;
+}
+
+.expense-controls {
+    display: flex;
+    gap: var(--spacing-sm);
+    align-items: center;
+}
+
+.type-toggle {
+    display: flex;
+    background: #f1f5f9;
+    padding: 4px;
+    border-radius: var(--radius-md);
+    gap: 4px;
+}
+
+.toggle-btn {
+    border: none;
+    background: transparent;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-weight: 700;
+    transition: all var(--transition-fast);
+    color: #64748b;
+}
+
+.toggle-btn.active {
+    background: var(--primary);
+    color: white;
+    box-shadow: var(--shadow-sm);
+}
+
+.expense-value-input {
+    width: 100px !important;
+    text-align: right;
+    font-weight: 600;
+}
+
+.expense-amount-display {
+    font-weight: 700;
+    color: var(--secondary);
+    text-align: right;
+    font-family: var(--font-display);
+}
+
+/* Add Button */
+.add-expense-btn {
+    width: 100%;
+    padding: var(--spacing-md);
+    border: 2px dashed #cbd5e1;
+    border-radius: var(--radius-lg);
+    background: transparent;
+    color: #64748b;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-base);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.add-expense-btn:hover {
+    background: rgba(102, 126, 234, 0.05);
+    border-color: var(--primary);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.plus-icon {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+@media (min-width: 640px) {
+    .expense-item {
+        grid-template-columns: 1fr auto auto;
+        align-items: center;
+    }
+}
